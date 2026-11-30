@@ -31,6 +31,7 @@ Philosophy: Terminal-first, automated, and built from scratch.
 
 **Systems, Networking & Tools**  
 ![Linux](https://img.shields.io/badge/Linux-161B22?style=for-the-badge&logo=linux&logoColor=FCC624)
+![Windows Server](https://img.shields.io/badge/Windows%20Server-161B22?style=for-the-badge&logo=windows&logoColor=0078D6)
 ![Cisco](https://img.shields.io/badge/Cisco%20Networking-161B22?style=for-the-badge&logo=cisco&logoColor=1BA0D7)
 ![MikroTik](https://img.shields.io/badge/MikroTik-161B22?style=for-the-badge&logo=mikrotik&logoColor=FFFFFF)
 ![VMware](https://img.shields.io/badge/VMware-161B22?style=for-the-badge&logo=vmware&logoColor=0091DA)
@@ -49,3 +50,23 @@ Philosophy: Terminal-first, automated, and built from scratch.
 | **[Arabesk-Radio-Player](https://github.com/GatewayNotFound/Arabesk-Radio-Player)** | `Python` | Lightweight terminal/desktop Arabesk radio player. |
 
 ---
+
+### `>_` GitHub Analytics
+
+<div align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=GatewayNotFound&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GatewayNotFound&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF" />
+</div>
+
+---
+
+### `>_` Connect
+
+<div align="left">
+  <a href="https://github.com/GatewayNotFound">
+    <img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.reddit.com/user/GatewayNotFound">
+    <img src="https://img.shields.io/badge/Reddit-161B22?style=for-the-badge&logo=reddit&logoColor=FF4500" />
+  </a>
+</div>
