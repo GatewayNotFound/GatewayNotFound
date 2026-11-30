@@ -48,16 +48,6 @@ Philosophy: Terminal-first, automated, and built from scratch.
 | **[packettracer-linux-installer](https://github.com/GatewayNotFound/packettracer-linux-installer)** | `Shell` | Automated Cisco Packet Tracer installer supporting Arch, Debian, Fedora, and openSUSE. |
 | **[nvidia-driver-installer](https://github.com/GatewayNotFound/nvidia-driver-installer)** | `Shell` | Automated NVIDIA driver installer for Debian, Ubuntu, and Arch Linux. |
 | **[Arabesk-Radio-Player](https://github.com/GatewayNotFound/Arabesk-Radio-Player)** | `Python` | Lightweight terminal/desktop Arabesk radio player. |
-
----
-
-### `>_` GitHub Analytics
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=GatewayNotFound&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GatewayNotFound&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF" />
-</div>
-
 ---
 
 ### `>_` Connect
